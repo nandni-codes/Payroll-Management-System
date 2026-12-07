@@ -1,0 +1,18 @@
+
+# Compiled Java files
+bin/
+*.class
+
+# Eclipse temporary files
+.metadata/
+.settings/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Log files
+*.log
+
+# Generated employee data
+employee.txt
